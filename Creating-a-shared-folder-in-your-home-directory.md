@@ -1,0 +1,1 @@
+While we usually want that the files and directories in our home directory remain private, sometimes it is useful to have a folder that other people can access.

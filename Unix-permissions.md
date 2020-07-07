@@ -26,7 +26,6 @@ drwxrwxr-x. 3 acarril acarril   25 Sep 12  2019 rpm
 -rw-rw-r--. 1 acarril acarril 3019 Dec 12  2019 termite.terminfo
 ```
 
-It is useful to dissect what this output means.
 A given entry of the output of `ls -l` has the following components (taken from this [SE answer](https://unix.stackexchange.com/a/140944/374541)):
 ```
 -rwxrw-r--    10    root   root 2048    Jan 13 07:11 file.sh
@@ -47,11 +46,10 @@ A given entry of the output of `ls -l` has the following components (taken from 
 The first column of the `ls -l` output is what we're interested in, as it summarizes the permissions of a given entry.
 Unix file and directory permission is in the form of a 3×3 structure: three types of permissions (**r**ead, **w**rite and e**x**ecute) available for three types of users (**u**ser, **g**roup and **o**thers).
 
-
-
-
 |         | Directories                                  | Files                             |
 |---------|----------------------------------------------|-----------------------------------|
 | Read    | List files and folders in directory          | Read contents of file             |
 | Write   | Create files and subdirectories in directory | Write/modify contents of file     |
 | Execute | Enter the directory                          | Execute file as program or script |
+
+![](https://pbs.twimg.com/media/DaMLUoGXUAI21V6.jpg)

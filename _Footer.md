@@ -1,1 +1,0 @@
-Remember that `~` is a shorthand for our home directory. In Linux, it usually stands for `/home/<user>`, while in macOS it stands for `/Users/<user>`.

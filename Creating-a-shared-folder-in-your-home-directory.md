@@ -48,3 +48,8 @@ Now we use the `chmod` command with `go=r` to grant read (and execute) permissio
 The `-R` flag makes this recursive, so that it affects all subdirectories.
 This is not strictly necessary in this case, since we know `~/Public` is empty.
 However, it might be useful in case we want to modify the permissions of an existing and already populated directory.
+
+
+### Acknowledgements 
+
+Thanks to Karl Schulze for helping me test these commands in the Princeton servers.

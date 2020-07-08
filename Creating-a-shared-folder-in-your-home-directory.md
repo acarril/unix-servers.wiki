@@ -1,7 +1,8 @@
 While we usually want that the files and directories in our home directory remain private, sometimes it is useful to have a folder that other people can access.
 Here we'll go through the basics of creating a shared folder in our home directory that other users can read (and possibly write to), while maintaining the privacy of our home directory.
 
-First we'll go through a short, step-by-step guide on how to achieve our immediate goal, but in the end there is a small primer on Unix file and directory permission which I strongly suggest your read.
+Here we'll go through a short, step-by-step guide on how to achieve our immediate goal.
+However, I strongly recommend you also read [this small primer on Unix file and directory permissions](../Unix-permissions) to better understand what we are doing.
 
 # tl;dr
 

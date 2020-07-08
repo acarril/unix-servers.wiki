@@ -3,11 +3,11 @@ Here we'll go through the basics of creating a shared folder in our home directo
 
 First we'll go through a short, step-by-step guide on how to achieve our immediate goal, but in the end there is a small primer on Unix file and directory permission which I strongly suggest your read.
 
-### tl;dr
+# tl;dr
 
 Group and Others permissions should be set to execute for all parent directories in order to grant read and/or write access to shared subdirectory. Then the shared directory itself should be recursively set to the proper permissions (i.e. read and/or write), as well as execute.
 
-### Step by step
+# Step by step
 
 1. First we need to check our own home directory's permissions.
 We can list all users' home directories, along with other useful information, with
@@ -50,6 +50,6 @@ This is not strictly necessary in this case, since we know `~/Public` is empty.
 However, it might be useful in case we want to modify the permissions of an existing and already populated directory.
 
 
-### Acknowledgements 
+# Acknowledgements 
 
 Thanks to Karl Schulze for helping me test these commands in the Princeton servers.
